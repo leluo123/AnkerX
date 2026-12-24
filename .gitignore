@@ -1,0 +1,7 @@
+module/build/
+module/AnkerX.apk
+module/AnkerX.apk.idsig
+module/*.db
+*.idsig
+.DS_Store
+__pycache__/

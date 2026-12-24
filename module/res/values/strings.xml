@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnkerX</string>
+    <string name="app_desc">设备空间里的 soundcore 耳机控制卡片：左/右/仓电量 + 环境音 + 音效 + 空间音频 + 开关</string>
+    <string name="xposed_desc">AnkerX：在「设备空间」详情页注入卡片，直连耳机控制</string>
+    <string-array name="xposed_scope">
+        <item>com.heytap.mydevices</item>
+    </string-array>
+</resources>
