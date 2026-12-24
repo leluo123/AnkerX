@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="media/AnkerX_intro.mp4">▶ 观看 60 秒产品介绍视频</a>
+  <a href="media/AnkerX_intro.mp4">▶ 观看 42 秒产品介绍视频</a>（1080×1920 · 30fps · 字幕 <a href="media/AnkerX_intro.srt">srt</a>）
 </p>
 
 ---
